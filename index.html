@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f8dce7" />
+  <title>A Little Apology 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true" id="ambient"></div>
+  <main class="app">
+    <section class="screen active" id="welcome">
+      <div class="eyebrow">A tiny website, a big apology</div>
+      <div class="bear-wrap"><div class="bear" id="welcomeBear" aria-label="A cute white teddy bear">
+        <span class="ear left"></span><span class="ear right"></span>
+        <span class="arm left"></span><span class="arm right"></span>
+        <span class="face"><i class="eye left-eye"></i><i class="eye right-eye"></i><i class="cheek left-cheek"></i><i class="cheek right-cheek"></i><i class="mouth"></i></span>
+        <span class="belly-heart">♡</span>
+      </div></div>
+      <h1>Heyyy you! <span>🥺</span></h1>
+      <p class="subtitle">I have something to tell you...</p>
+      <button class="primary" id="startBtn">Okay, tell me... <span>💗</span></button>
+      <p class="tiny-note">P.S. A very nervous bear is involved.</p>
+    </section>
+
+    <section class="screen" id="apology">
+      <div class="bear-wrap small"><div class="bear letter-bear">
+        <span class="ear left"></span><span class="ear right"></span><span class="arm left"></span><span class="arm right"></span>
+        <span class="face"><i class="eye left-eye"></i><i class="eye right-eye"></i><i class="cheek left-cheek"></i><i class="cheek right-cheek"></i><i class="mouth"></i></span>
+        <span class="belly-heart">♡</span><span class="letter">💌</span>
+      </div></div>
+      <h1>I'm sorry. 🥺</h1>
+      <div class="choices">
+        <button class="angry" id="angryBtn">I'm still angry at you 😤</button>
+        <button class="forgive" id="forgiveBtn">Yes, I forgive you 💗</button>
+      </div>
+      <p class="reaction" id="reaction" aria-live="polite">The bear is waiting very nervously...</p>
+    </section>
+
+    <section class="screen" id="celebration">
+      <div class="eyebrow">Peace has been restored</div>
+      <div class="bear-wrap celebration-bear-wrap">
+        <div class="bear smug-bear" id="smugBear">
+          <span class="ear left"></span><span class="ear right"></span><span class="arm left"></span><span class="arm right"></span>
+          <span class="face"><i class="eye left-eye"></i><i class="eye right-eye"></i><i class="cheek left-cheek"></i><i class="cheek right-cheek"></i><i class="mouth"></i></span>
+          <span class="belly-heart">♡</span><span class="shades">▰ ▰</span>
+        </div>
+      </div>
+      <h1 class="smug-line">See? I'm impossible to stay mad at. 😌</h1>
+      <p class="subtitle">Hehe. This bear knew it. 😎</p>
+      <div class="final-card">
+        <p>Thanks for hearing me out. I’ll still make sure my actions match my apology. 💗</p>
+      </div>
+      <button class="secondary" id="replayBtn">Replay the bear drama ↻</button>
+    </section>
+  </main>
+
+  <button class="sound-toggle" id="soundToggle" aria-label="Toggle sound" title="Toggle sound">♫ <span>Sound off</span></button>
+  <footer>Made with a little pink, one sorry bear, and good intentions.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
